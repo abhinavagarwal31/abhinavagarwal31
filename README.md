@@ -1,33 +1,26 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" alt="Abhinav Agarwal. I build AI products, full-stack apps, and the protocols underneath." width="100%">
-</picture>
+<img src="assets/hero.svg" alt="Abhinav Agarwal. I build AI products, full-stack apps, and the protocols underneath. Code by language: TypeScript 39%, JavaScript 29%, Python 22%, Kotlin 10%, Java 1%." width="100%">
 
 I like projects where the hard part is a design decision: when an AI should stop and ask a human, what a program should do when it isn't sure, how two devices agree on state over a flaky network.
 
 [LinkedIn](https://www.linkedin.com/in/abhinav-agarwalabhi/) · [Email](mailto:abhinav31.contact@gmail.com)
 
-## Featured work
+## The workshop
 
-### [IOBus](https://github.com/abhinavagarwal31/iobus)
-**An Android phone as a wireless keyboard, trackpad and control center for a Mac.** It runs over local Wi-Fi on a custom binary protocol with a 4-byte header: TCP carries control messages, UDP carries input. The Mac is discovered automatically over mDNS, and battery, volume and lock status are pushed to the phone when they change.
+<a href="https://github.com/abhinavagarwal31/iobus"><img src="assets/iobus.svg" alt="IOBus: an Android phone becomes a wireless keyboard and trackpad for a Mac" width="100%"></a>
 
-`Kotlin` `Jetpack Compose` `Python` `asyncio`
+Custom binary protocol with a 4-byte header. TCP carries control messages, UDP carries input, and the Mac is found automatically over mDNS. **[Open IOBus](https://github.com/abhinavagarwal31/iobus)**
 
-### [Wanderbook](https://github.com/abhinavagarwal31/Wanderbook) · [live app](https://wanderbook-7rnn.onrender.com)
-**Turns a trip's photos into a travel book with turning pages.** It sorts photos into days and places from their time and GPS data. Photos it can't place confidently go to a sorting board for you to decide, never guessed. Backed by 500+ automated tests.
+<a href="https://github.com/abhinavagarwal31/Wanderbook"><img src="assets/wanderbook.svg" alt="Wanderbook: turns a trip's photos into a travel book, sorted by time and place" width="100%"></a>
 
-`TypeScript` `React` `Express` `MongoDB` `Playwright`
+Photos it can't place confidently go to a sorting board for you to decide, never guessed. Backed by 500+ automated tests. **[Open Wanderbook](https://github.com/abhinavagarwal31/Wanderbook)** · **[Live app](https://wanderbook-7rnn.onrender.com)**
 
-### [MergeLens](https://github.com/abhinavagarwal31/code_reviewer)
-**AI code review for GitHub pull requests.** A webhook picks up each PR, strips noise from the diff, posts inline comments with a risk score, and streams results to a live dashboard. You can switch between GPT-4o and Claude at runtime and compare them.
+<a href="https://github.com/abhinavagarwal31/code_reviewer"><img src="assets/mergelens.svg" alt="MergeLens: AI reviews every pull request, comments on the exact line, and scores the risk" width="100%"></a>
 
-`Python` `FastAPI` `React` `SSE`
+Results stream to a live dashboard, and you can switch between GPT-4o and Claude at runtime to compare them. **[Open MergeLens](https://github.com/abhinavagarwal31/code_reviewer)**
 
-### [Nuskha](https://github.com/garvitsachdevaa/nuskha) · team project
-**Voice-first, multilingual teleconsultation for rural health centres.** Patients describe symptoms in their own language, and a remote doctor reviews a cited summary and signs the prescription. I worked on the doctor app, prescriptions, follow-up calls and structured booth intake.
+<a href="https://github.com/garvitsachdevaa/nuskha"><img src="assets/nuskha.svg" alt="Nuskha, a team project: patients speak in their own language, and a remote doctor reviews and prescribes" width="100%"></a>
 
-`TypeScript` `Next.js` `Speech AI`
+Voice-first teleconsultation for rural health centres. I worked on the doctor app, prescriptions, follow-up calls and structured booth intake. **[Open Nuskha](https://github.com/garvitsachdevaa/nuskha)**
 
 ## More projects
 

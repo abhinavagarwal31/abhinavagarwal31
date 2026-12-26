@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 240" role="img" aria-label="IOBus: An Android phone becomes a wireless keyboard and trackpad for a Mac. Built with Kotlin / Jetpack Compose / Python.">
+<style>
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes back{to{transform:rotate(-360deg)}}
+@keyframes pulse{50%{opacity:.55}}
+@keyframes flow{to{stroke-dashoffset:-120}}
+@keyframes scan{0%,100%{transform:translateY(0)}50%{transform:translateY(130px)}}
+@keyframes wave{50%{transform:scaleY(.35)}}
+.flow{animation:flow 2.4s linear infinite}.pulse{animation:pulse 3s ease-in-out infinite}.scan{animation:scan 5s ease-in-out infinite}
+.wave{animation:wave 1.4s ease-in-out infinite}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs><pattern id="g" width="25" height="25" patternUnits="userSpaceOnUse"><path d="M25 0H0V25" fill="none" stroke="#5fdcff" stroke-opacity=".055"/></pattern>
+<radialGradient id="core"><stop offset="0" stop-color="#fff"/><stop offset=".35" stop-color="#b9f1ff"/><stop offset=".7" stop-color="#5fdcff" stop-opacity=".45"/><stop offset="1" stop-color="#5fdcff" stop-opacity="0"/></radialGradient></defs>
+<rect width="1000" height="240" rx="6" fill="#050a11"/><rect width="1000" height="240" rx="6" fill="url(#g)"/>
+<g fill="none" stroke="#5fdcff" stroke-width="2.5"><path d="M10 36V10H36"/><path d="M964 10H990V36"/><path d="M10 204V230H36"/><path d="M964 230H990V204"/></g>
+<text x="44" y="56" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="18" font-weight="600" fill="#ffc24b" >MK I</text>
+<text x="44" y="106" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="44" font-weight="750" fill="#eefaff" >IOBus</text>
+<text x="44" y="146" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="22" font-weight="400" fill="#eefaff" >An Android phone becomes a wireless</text>
+<text x="44" y="175" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="22" font-weight="400" fill="#eefaff" >keyboard and trackpad for a Mac.</text>
+<text x="44" y="212" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="18" font-weight="400" fill="#5fdcff" >Kotlin / Jetpack Compose / Python</text>
+<g fill="none" stroke="#5fdcff" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><rect x="640" y="45" width="78" height="150" rx="11"/><rect x="649" y="60" width="60" height="78" stroke="#17455a"/><path d="M649 152h60M649 164h60M649 176h60" stroke-dasharray="7 5"/>
+<rect x="838" y="65" width="116" height="82" rx="6"/><path d="M822 163h148l-9 13H831z"/><path d="M884 92l0 26 7-6 5 10 5-2-5-10 9-1z" fill="#5fdcff" stroke="none"/>
+<path d="M728 90H828M728 125H828" stroke="#17455a"/><path class="flow" d="M728 90H828" stroke="#ffc24b" stroke-width="4" stroke-dasharray="10 50"/><path class="flow" d="M728 125H828" stroke-width="4" stroke-dasharray="6 14"/><text x="778" y="78" text-anchor="middle" stroke="none" fill="#ffc24b" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15">TCP</text><text x="778" y="150" text-anchor="middle" stroke="none" fill="#5fdcff" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15">UDP</text></g></svg>
