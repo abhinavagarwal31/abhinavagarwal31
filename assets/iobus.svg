@@ -1,24 +1,50 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 240" role="img" aria-label="IOBus: An Android phone becomes a wireless keyboard and trackpad for a Mac. Built with Kotlin / Jetpack Compose / Python.">
-<style>
-@keyframes spin{to{transform:rotate(360deg)}}
-@keyframes back{to{transform:rotate(-360deg)}}
-@keyframes pulse{50%{opacity:.55}}
-@keyframes flow{to{stroke-dashoffset:-120}}
-@keyframes scan{0%,100%{transform:translateY(0)}50%{transform:translateY(130px)}}
-@keyframes wave{50%{transform:scaleY(.35)}}
-.flow{animation:flow 2.4s linear infinite}.pulse{animation:pulse 3s ease-in-out infinite}.scan{animation:scan 5s ease-in-out infinite}
-.wave{animation:wave 1.4s ease-in-out infinite}
-@media (prefers-reduced-motion:reduce){*{animation:none!important}}
-</style>
-<defs><pattern id="g" width="25" height="25" patternUnits="userSpaceOnUse"><path d="M25 0H0V25" fill="none" stroke="#5fdcff" stroke-opacity=".055"/></pattern>
-<radialGradient id="core"><stop offset="0" stop-color="#fff"/><stop offset=".35" stop-color="#b9f1ff"/><stop offset=".7" stop-color="#5fdcff" stop-opacity=".45"/><stop offset="1" stop-color="#5fdcff" stop-opacity="0"/></radialGradient></defs>
-<rect width="1000" height="240" rx="6" fill="#050a11"/><rect width="1000" height="240" rx="6" fill="url(#g)"/>
-<g fill="none" stroke="#5fdcff" stroke-width="2.5"><path d="M10 36V10H36"/><path d="M964 10H990V36"/><path d="M10 204V230H36"/><path d="M964 230H990V204"/></g>
-<text x="44" y="56" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="18" font-weight="600" fill="#ffc24b" >MK I</text>
-<text x="44" y="106" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="44" font-weight="750" fill="#eefaff" >IOBus</text>
-<text x="44" y="146" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="22" font-weight="400" fill="#eefaff" >An Android phone becomes a wireless</text>
-<text x="44" y="175" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="22" font-weight="400" fill="#eefaff" >keyboard and trackpad for a Mac.</text>
-<text x="44" y="212" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="18" font-weight="400" fill="#5fdcff" >Kotlin / Jetpack Compose / Python</text>
-<g fill="none" stroke="#5fdcff" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><rect x="640" y="45" width="78" height="150" rx="11"/><rect x="649" y="60" width="60" height="78" stroke="#17455a"/><path d="M649 152h60M649 164h60M649 176h60" stroke-dasharray="7 5"/>
-<rect x="838" y="65" width="116" height="82" rx="6"/><path d="M822 163h148l-9 13H831z"/><path d="M884 92l0 26 7-6 5 10 5-2-5-10 9-1z" fill="#5fdcff" stroke="none"/>
-<path d="M728 90H828M728 125H828" stroke="#17455a"/><path class="flow" d="M728 90H828" stroke="#ffc24b" stroke-width="4" stroke-dasharray="10 50"/><path class="flow" d="M728 125H828" stroke-width="4" stroke-dasharray="6 14"/><text x="778" y="78" text-anchor="middle" stroke="none" fill="#ffc24b" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15">TCP</text><text x="778" y="150" text-anchor="middle" stroke="none" fill="#5fdcff" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15">UDP</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 290" role="img" aria-label="IOBus: An Android phone as a wireless keyboard and trackpad for a Mac, over a custom binary protocol. Built with Kotlin / Compose / Python. Diagram: phone to Mac over TCP 9800 and UDP 9801, with the byte layout of a mouse-move packet.">
+<style>@keyframes f{to{stroke-dashoffset:-48}}@keyframes sw{to{transform:translateX(810px)}}.f{animation:f 1.8s linear infinite}.sw{animation:sw 14s linear infinite}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.sw{display:none}}</style>
+<rect width="1000" height="290" fill="#0d1117"/>
+<path d="M8 26V8H26" fill="none" stroke="#56d4ef" stroke-width="1.5" />
+<path d="M992 26V8H974" fill="none" stroke="#56d4ef" stroke-width="1.5" />
+<path d="M8 264V282H26" fill="none" stroke="#56d4ef" stroke-width="1.5" />
+<path d="M992 264V282H974" fill="none" stroke="#56d4ef" stroke-width="1.5" />
+<text x="40" y="74" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="40" font-weight="700" fill="#f0f6fc">IOBus</text>
+<text x="40" y="116" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="21" font-weight="400" fill="#f0f6fc">An Android phone as a wireless</text>
+<text x="40" y="145" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="21" font-weight="400" fill="#f0f6fc">keyboard and trackpad for a Mac,</text>
+<text x="40" y="174" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="21" font-weight="400" fill="#f0f6fc">over a custom binary protocol.</text>
+<text x="40" y="250" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#56d4ef">Kotlin / Compose / Python</text>
+<path d="M400 34V256" fill="none" stroke="#3a4a5a" stroke-width="1" />
+<rect x="430" y="40" width="150" height="62" fill="#0d1117" stroke="#3a4a5a" stroke-width="1.5"/><text x="505" y="68" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#f0f6fc">Android</text>
+<text x="505" y="88" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" font-weight="400" fill="#93a4b5">Kotlin</text>
+<rect x="810" y="40" width="150" height="62" fill="#0d1117" stroke="#3a4a5a" stroke-width="1.5"/><text x="885" y="68" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#f0f6fc">macOS</text>
+<text x="885" y="88" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" font-weight="400" fill="#93a4b5">Python</text>
+<path d="M580 58H808" fill="none" stroke="#56d4ef" stroke-width="1.5" class="f" stroke-dasharray="8 4"/>
+<path d="M800 53L808 58L800 63" fill="none" stroke="#56d4ef" stroke-width="1.5" />
+<text x="695" y="50" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" font-weight="400" fill="#93a4b5">TCP 9800 control</text>
+<path d="M580 86H808" fill="none" stroke="#56d4ef" stroke-width="1.5" class="f" stroke-dasharray="8 4"/>
+<path d="M800 81L808 86L800 91" fill="none" stroke="#56d4ef" stroke-width="1.5" />
+<text x="695" y="106" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" font-weight="400" fill="#93a4b5">UDP 9801 input</text>
+<text x="430" y="150" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" font-weight="400" fill="#f0f6fc">MOUSE_MOVE, 12 bytes on the wire</text>
+<rect x="430.0" y="164" width="44.2" height="40" fill="none" stroke="#56d4ef" stroke-width="1.5"/><text x="452.083" y="190" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#f0f6fc">05</text>
+<rect x="474.2" y="164" width="44.2" height="40" fill="none" stroke="#56d4ef" stroke-width="1.5"/><text x="496.25" y="190" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#f0f6fc">20</text>
+<rect x="518.3" y="164" width="44.2" height="40" fill="none" stroke="#56d4ef" stroke-width="1.5"/><text x="540.417" y="190" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#f0f6fc">00</text>
+<rect x="562.5" y="164" width="44.2" height="40" fill="none" stroke="#56d4ef" stroke-width="1.5"/><text x="584.583" y="190" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#f0f6fc">08</text>
+<rect x="606.7" y="164" width="44.2" height="40" fill="none" stroke="#3a4a5a" stroke-width="1.5"/><text x="628.75" y="190" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#93a4b5">t</text>
+<rect x="650.8" y="164" width="44.2" height="40" fill="none" stroke="#3a4a5a" stroke-width="1.5"/><text x="672.917" y="190" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#93a4b5">t</text>
+<rect x="695.0" y="164" width="44.2" height="40" fill="none" stroke="#3a4a5a" stroke-width="1.5"/><text x="717.083" y="190" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#93a4b5">t</text>
+<rect x="739.2" y="164" width="44.2" height="40" fill="none" stroke="#3a4a5a" stroke-width="1.5"/><text x="761.25" y="190" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#93a4b5">t</text>
+<rect x="783.3" y="164" width="44.2" height="40" fill="none" stroke="#3a4a5a" stroke-width="1.5"/><text x="805.417" y="190" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#93a4b5">dx</text>
+<rect x="827.5" y="164" width="44.2" height="40" fill="none" stroke="#3a4a5a" stroke-width="1.5"/><text x="849.583" y="190" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#93a4b5">dx</text>
+<rect x="871.7" y="164" width="44.2" height="40" fill="none" stroke="#3a4a5a" stroke-width="1.5"/><text x="893.75" y="190" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#93a4b5">dy</text>
+<rect x="915.8" y="164" width="44.2" height="40" fill="none" stroke="#3a4a5a" stroke-width="1.5"/><text x="937.917" y="190" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#93a4b5">dy</text>
+<path d="M434.0 212v6H470.2v-6" fill="none" stroke="#93a4b5" stroke-width="1" />
+<text x="452.083" y="238" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" font-weight="400" fill="#93a4b5">ver</text>
+<path d="M478.2 212v6H514.3v-6" fill="none" stroke="#93a4b5" stroke-width="1" />
+<text x="496.25" y="238" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" font-weight="400" fill="#93a4b5">type</text>
+<path d="M522.3 212v6H602.7v-6" fill="none" stroke="#93a4b5" stroke-width="1" />
+<text x="562.5" y="238" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" font-weight="400" fill="#93a4b5">length</text>
+<path d="M610.7 212v6H779.3v-6" fill="none" stroke="#93a4b5" stroke-width="1" />
+<text x="695" y="238" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" font-weight="400" fill="#93a4b5">timestamp u32</text>
+<path d="M787.3 212v6H867.7v-6" fill="none" stroke="#93a4b5" stroke-width="1" />
+<text x="827.5" y="238" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" font-weight="400" fill="#93a4b5">i16</text>
+<path d="M875.7 212v6H956.0v-6" fill="none" stroke="#93a4b5" stroke-width="1" />
+<text x="915.833" y="238" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" font-weight="400" fill="#93a4b5">i16</text>
+</svg>
