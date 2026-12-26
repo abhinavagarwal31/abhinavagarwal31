@@ -1,6 +1,6 @@
-<img src="assets/hero-wireframe.svg" alt="Abhinav Agarwal. I build AI products, full-stack apps, and the protocols underneath. A wireframe surface shows 820 contributions from Dec 2025 to Dec 2026. Code by language: TypeScript 39%, JavaScript 29%, Python 22%, Kotlin 10%, Java 1%." width="100%">
+<img src="assets/banner.svg" alt="Abhinav Agarwal. I like building cool things, often to make my own life easier. A wireframe surface shows 820 contributions from Dec 2025 to Dec 2026. Code by language: TypeScript 39%, JavaScript 29%, Python 22%, Kotlin 10%, Java 1%." width="100%">
 
-I like projects where the hard part is a design decision: when an AI should stop and ask a human, what a program should do when it isn't sure, how two devices agree on state over a flaky network.
+I like building cool things. Ideas often come to me when something in my day could be more convenient, so I try to build it.
 
 [LinkedIn](https://www.linkedin.com/in/abhinav-agarwalabhi/) · [Email](mailto:abhinav31.contact@gmail.com)
 
