@@ -1,4 +1,4 @@
-<img src="assets/hero.svg" alt="Abhinav Agarwal. I build AI products, full-stack apps, and the protocols underneath. A wireframe surface shows 820 contributions from Dec 2025 to Dec 2026. Code by language: TypeScript 39%, JavaScript 29%, Python 22%, Kotlin 10%, Java 1%." width="100%">
+<img src="assets/hero-wireframe.svg" alt="Abhinav Agarwal. I build AI products, full-stack apps, and the protocols underneath. A wireframe surface shows 820 contributions from Dec 2025 to Dec 2026. Code by language: TypeScript 39%, JavaScript 29%, Python 22%, Kotlin 10%, Java 1%." width="100%">
 
 I like projects where the hard part is a design decision: when an AI should stop and ask a human, what a program should do when it isn't sure, how two devices agree on state over a flaky network.
 
@@ -6,19 +6,19 @@ I like projects where the hard part is a design decision: when an AI should stop
 
 ## Featured work
 
-<a href="https://github.com/abhinavagarwal31/iobus"><img src="assets/iobus.svg" alt="IOBus: an Android phone as a wireless keyboard and trackpad for a Mac, with a diagram of its connection and mouse packet layout" width="100%"></a>
+<a href="https://github.com/abhinavagarwal31/iobus"><img src="assets/iobus-wireframe.svg" alt="IOBus: an Android phone as a wireless keyboard and trackpad for a Mac, with a diagram of its connection and mouse packet layout" width="100%"></a>
 
 Custom binary protocol with a 4-byte header. TCP carries control messages, UDP carries input, and the Mac is found automatically over mDNS. **[Open IOBus](https://github.com/abhinavagarwal31/iobus)**
 
-<a href="https://github.com/abhinavagarwal31/Wanderbook"><img src="assets/wanderbook.svg" alt="Wanderbook: turns a trip's photos into a travel book, with a diagram of how photos are sorted" width="100%"></a>
+<a href="https://github.com/abhinavagarwal31/Wanderbook"><img src="assets/wanderbook-wireframe.svg" alt="Wanderbook: turns a trip's photos into a travel book, with a diagram of how photos are sorted" width="100%"></a>
 
 Photos it can't place confidently go to a sorting board for you to decide, never guessed. Backed by 500+ automated tests. **[Open Wanderbook](https://github.com/abhinavagarwal31/Wanderbook)** · **[Live app](https://wanderbook-7rnn.onrender.com)**
 
-<a href="https://github.com/abhinavagarwal31/code_reviewer"><img src="assets/mergelens.svg" alt="MergeLens: AI reviews every pull request, comments on the exact line, and scores the risk, with a diagram of the review pipeline" width="100%"></a>
+<a href="https://github.com/abhinavagarwal31/code_reviewer"><img src="assets/mergelens-wireframe.svg" alt="MergeLens: AI reviews every pull request, comments on the exact line, and scores the risk, with a diagram of the review pipeline" width="100%"></a>
 
 Results stream to a live dashboard, and you can switch AI models at runtime to compare them. **[Open MergeLens](https://github.com/abhinavagarwal31/code_reviewer)**
 
-<a href="https://github.com/garvitsachdevaa/nuskha"><img src="assets/nuskha.svg" alt="Nuskha, a team project: patients speak in their own language, and a remote doctor reviews and prescribes, with a diagram of the patient flow" width="100%"></a>
+<a href="https://github.com/garvitsachdevaa/nuskha"><img src="assets/nuskha-wireframe.svg" alt="Nuskha, a team project: patients speak in their own language, and a remote doctor reviews and prescribes, with a diagram of the patient flow" width="100%"></a>
 
 Voice-first teleconsultation for rural health centres. I worked on the doctor app, prescriptions, follow-up calls and structured booth intake. **[Open Nuskha](https://github.com/garvitsachdevaa/nuskha)**
 
