@@ -20,7 +20,7 @@ Photos it can't place confidently go to a sorting board for you to decide, never
 
 Voice-first teleconsultation for rural health centres. I worked on the doctor app, prescriptions, follow-up calls and structured booth intake. Backed by 300+ automated tests. **[Open Nuskha](https://github.com/garvitsachdevaa/nuskha)**
 
-<a href="https://github.com/abhinavagarwal31/amigo"><img src="assets/amigo-wireframe.svg" alt="Amigo: helps World Cup volunteers answer fans in any language without inventing facts, with a diagram of how questions are routed" width="100%"></a>
+<a href="https://github.com/abhinavagarwal31/amigo"><img src="assets/amigo-flow.svg" alt="Amigo: helps World Cup volunteers answer fans in any language without inventing facts, with a diagram of how questions are routed" width="100%"></a>
 
 Emergencies go to a human by fixed rules, before any AI is involved. Backed by 100+ automated tests. **[Open Amigo](https://github.com/abhinavagarwal31/amigo)**
 

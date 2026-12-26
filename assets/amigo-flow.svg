@@ -32,8 +32,8 @@
 <path d="M820 206L828 211L820 216" fill="none" stroke="#56d4ef" stroke-width="1.5" />
 <rect x="830" y="180" width="130" height="62" fill="#0d1117" stroke="#56d4ef" stroke-width="1.5"/><text x="895" y="208" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#f0f6fc">AI phrasing</text>
 <text x="895" y="228" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" font-weight="400" fill="#93a4b5">translates</text>
-<path d="M895 180V141H495V178" fill="none" stroke="#56d4ef" stroke-width="1.5" class="f" stroke-dasharray="8 4"/>
-<path d="M490 170L495 178L500 170" fill="none" stroke="#56d4ef" stroke-width="1.5" />
+<path d="M895 242V264H495V246" fill="none" stroke="#56d4ef" stroke-width="1.5" class="f" stroke-dasharray="8 4"/>
+<path d="M490 252L495 244L500 252" fill="none" stroke="#56d4ef" stroke-width="1.5" />
 <rect x="430" y="180" width="130" height="62" fill="#0d1117" stroke="#3a4a5a" stroke-width="1.5"/><text x="495" y="208" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#f0f6fc">volunteer</text>
 <text x="495" y="228" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" font-weight="400" fill="#93a4b5">gets answer</text>
 </svg>
