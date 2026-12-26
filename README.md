@@ -2,6 +2,8 @@
 
 I like building cool things. Ideas often come to me when something in my day could be more convenient, so I try to build it.
 
+Maybe that's ambitious, maybe it's a little childish. Either way, I love tech that's fun to use and makes you feel like you have your own high-tech workshop.
+
 [LinkedIn](https://www.linkedin.com/in/abhinav-agarwalabhi/) · [Email](mailto:abhinav31.contact@gmail.com)
 
 ## Featured work
@@ -14,23 +16,18 @@ Custom binary protocol with a 4-byte header. TCP carries control messages, UDP c
 
 Photos it can't place confidently go to a sorting board for you to decide, never guessed. Backed by 500+ automated tests. **[Open Wanderbook](https://github.com/abhinavagarwal31/Wanderbook)** · **[Live app](https://wanderbook-7rnn.onrender.com)**
 
-<a href="https://github.com/abhinavagarwal31/code_reviewer"><img src="assets/mergelens-wireframe.svg" alt="MergeLens: AI reviews every pull request, comments on the exact line, and scores the risk, with a diagram of the review pipeline" width="100%"></a>
-
-Results stream to a live dashboard, and you can switch AI models at runtime to compare them. **[Open MergeLens](https://github.com/abhinavagarwal31/code_reviewer)**
-
 <a href="https://github.com/garvitsachdevaa/nuskha"><img src="assets/nuskha-wireframe.svg" alt="Nuskha, a team project: patients speak in their own language, and a remote doctor reviews and prescribes, with a diagram of the patient flow" width="100%"></a>
 
-Voice-first teleconsultation for rural health centres. I worked on the doctor app, prescriptions, follow-up calls and structured booth intake. **[Open Nuskha](https://github.com/garvitsachdevaa/nuskha)**
+Voice-first teleconsultation for rural health centres. I worked on the doctor app, prescriptions, follow-up calls and structured booth intake. Backed by 300+ automated tests. **[Open Nuskha](https://github.com/garvitsachdevaa/nuskha)**
 
-## More projects
+<a href="https://github.com/abhinavagarwal31/amigo"><img src="assets/amigo-wireframe.svg" alt="Amigo: helps World Cup volunteers answer fans in any language without inventing facts, with a diagram of how questions are routed" width="100%"></a>
 
-| Project | What it does | Built with |
-|---|---|---|
-| [Amigo](https://github.com/abhinavagarwal31/amigo) | Multilingual assistant for World Cup volunteers. Facts come from a knowledge base, and emergencies escalate by fixed rules before any AI | JavaScript, Gemini, RAG |
-| [Scout](https://github.com/abhinavagarwal31/Scout) | News research agent that gives sourced answers tagged by confidence | Python, OpenAI |
-| [LumosPath](https://github.com/abhinavagarwal31/Roadmap-generator) · [live](https://roadmapgenerator-one.vercel.app) | Quizzes you on a topic, then builds a skill tree for your level | React, Firebase |
-| [ShopKart](https://github.com/abhinavagarwal31/ShopKart-project) · [live](https://shop-kart-project-lilac.vercel.app) | Online store with login, cart, stock checks and Razorpay payments | React, Express, MongoDB |
-| [Unix shell](https://github.com/abhinavagarwal31/codecrafters-shell-java) | A shell written from scratch, with pipelines, redirection and background jobs | Java |
+Emergencies go to a human by fixed rules, before any AI is involved. Backed by 100+ automated tests. **[Open Amigo](https://github.com/abhinavagarwal31/amigo)**
+
+## Also built
+
+- **[MergeLens](https://github.com/abhinavagarwal31/code_reviewer)**: AI code review that comments on the exact line of a pull request and scores the risk. Python, FastAPI, React
+- **[Unix shell](https://github.com/abhinavagarwal31/codecrafters-shell-java)**: a shell written from scratch, with pipelines, redirection and background jobs. Java
 
 ## Toolbox
 
