@@ -1,4 +1,4 @@
-<img src="assets/banner.svg" alt="Abhinav Agarwal. I like building cool things, often to make my own life easier. A wireframe surface shows 820 contributions from Dec 2025 to Dec 2026. Code by language: TypeScript 39%, JavaScript 29%, Python 22%, Kotlin 10%, Java 1%." width="100%">
+<img src="assets/banner.svg" alt="Abhinav Agarwal. I like building cool things, often to make my own life easier." width="100%">
 
 I like building cool things. Ideas often come to me when something in my day could be more convenient, so I try to build it.
 
