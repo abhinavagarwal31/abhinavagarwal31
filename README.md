@@ -29,7 +29,7 @@ Emergencies go to a human by fixed rules, before any AI is involved. Backed by 1
 
 ## Toolbox
 
-**Languages** · Python, TypeScript, JavaScript, Kotlin, Java<br>
+**Languages** · Python, JavaScript, TypeScript, Java, Kotlin<br>
 **Frontend** · React, Next.js, Tailwind CSS, Jetpack Compose<br>
 **Backend** · Node.js, Express, FastAPI, Flask, Spring Boot<br>
 **Data** · MongoDB, PostgreSQL, SQLite, Firebase<br>
